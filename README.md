@@ -1,95 +1,51 @@
 # Limpiador
 
-Sustituye `USUARIO` por la cuenta de GitHub donde esté publicado el repositorio.
-
-Limpiador de escritorio para macOS, Windows y Linux, escrito en Rust (`eframe`/`egui`). Mismas funciones en los tres sistemas: limpieza de cachés y registros, desinstalador con restos, análisis de espacio, mantenimiento, programas de inicio, protección y limpieza programada.
+Limpiador de escritorio para Windows, macOS y Linux. Mismas funciones en los tres sistemas: limpieza de cachés y registros, desinstalador con restos, análisis de espacio, mantenimiento, programas de inicio, protección y limpieza programada.
 
 No borra proyectos, documentos ni archivos antiguos. Solo cachés, registros y datos regenerables. El desinstalador manda todo a la papelera.
 
-## Requisitos comunes
+## Instalar (sin Rust)
 
-- Rust 1.95 o superior (`egui` 0.38 lo exige) con `cargo`: <https://rustup.rs>. Asegura que `~/.cargo/bin` esté en el PATH.
+Descarga el archivo de tu sistema desde [Releases](https://github.com/Jmezas/limpiador/releases/latest).
 
-## macOS
+### Windows
 
-1. Instala las herramientas de línea de comandos:
+1. Descarga `Limpiador-Setup.exe` y ábrelo.
+2. Sigue el asistente. Se instala solo para tu usuario, sin pedir administrador.
+3. Abre **Limpiador** desde el menú Inicio.
+
+Para desinstalar: Configuración > Aplicaciones > Limpiador.
+
+Si Windows muestra "Windows protegió su PC" (SmartScreen), pulsa **Más información** y luego **Ejecutar de todas formas**. Aparece porque el instalador no tiene firma de pago.
+
+También hay un `Limpiador-windows-x64.exe` portátil: no se instala, se ejecuta con doble clic.
+
+### macOS
+
+1. Descarga `Limpiador-macos-apple-silicon.zip` (Mac con chip M) o `Limpiador-macos-intel.zip`.
+2. Descomprime y arrastra `Limpiador.app` a Aplicaciones.
+3. La primera vez, clic derecho sobre la app > **Abrir** > **Abrir**. macOS avisa porque la app no está notarizada.
+
+Opcional:
+- Acceso total al disco, para limpiar `~/Library` completo: Ajustes del Sistema > Privacidad y seguridad > Acceso total al disco > añade Limpiador.
+- Antivirus con reglas de XProtect: `brew install yara`.
+
+### Linux
+
+1. Descarga `Limpiador-linux-x64.tar.gz`.
+2. Descomprime y ejecuta:
    ```sh
-   xcode-select --install
+   tar xzf Limpiador-linux-x64.tar.gz
+   ./limpiador
    ```
-2. Instala Rust:
-   ```sh
-   curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
-   ```
-3. Instala (sin clonar):
-   ```sh
-   cargo install --git https://github.com/USUARIO/limpiador --locked
-   ```
-   El binario queda en `~/.cargo/bin/limpiador`.
 
-**Opcional**
-- Antivirus con reglas de XProtect: `brew install yara`
-- Acceso total al disco (para analizar y limpiar `~/Library` completo): Ajustes del Sistema > Privacidad y seguridad > Acceso total al disco > añade `limpiador` (o la terminal desde la que lo abres).
-- El desinstalador pide permiso de Automatización para Finder la primera vez.
+Necesita un controlador Vulkan u OpenGL y estas bibliotecas (la mayoría ya vienen en el escritorio):
 
-## Windows
+- Debian / Ubuntu: `sudo apt install libxkbcommon0 libxkbcommon-x11-0 libwayland-client0 libx11-6 libxcursor1 libxrandr2 libxi6 libvulkan1 mesa-vulkan-drivers libgl1`
+- Fedora: `sudo dnf install libxkbcommon libxkbcommon-x11 libwayland-client libX11 libXcursor libXrandr libXi vulkan-loader mesa-vulkan-drivers mesa-libGL`
+- Arch: `sudo pacman -S libxkbcommon libxkbcommon-x11 wayland libx11 libxcursor libxrandr libxi vulkan-icd-loader mesa`
 
-1. Instala Visual Studio Build Tools con la carga **Desarrollo de escritorio con C++**: <https://visualstudio.microsoft.com/visual-cpp-build-tools/>
-2. Instala Rust con `rustup-init.exe` (toolchain `stable-x86_64-pc-windows-msvc`).
-3. En PowerShell, instala (sin clonar):
-   ```powershell
-   cargo install --git https://github.com/USUARIO/limpiador --locked
-   ```
-   El binario queda en `%USERPROFILE%\.cargo\bin\limpiador.exe`. No abre ventana de consola.
-
-**Notas**
-- Las tareas de administrador piden confirmación de UAC.
-- La protección usa Microsoft Defender (debe estar activo).
-- La limpieza programada usa el Programador de tareas (`schtasks`).
-
-## Linux
-
-1. Instala un compilador de C y las bibliotecas de ejecución. La app carga X11, Wayland y xkbcommon en tiempo de ejecución, así que no hacen falta los paquetes `-dev`. Dibuja con `wgpu`: necesita un controlador Vulkan u OpenGL.
-
-   Debian / Ubuntu:
-   ```sh
-   sudo apt install build-essential libxkbcommon0 libxkbcommon-x11-0 libwayland-client0 libx11-6 libxcursor1 libxrandr2 libxi6 libvulkan1 mesa-vulkan-drivers libgl1
-   ```
-   Fedora:
-   ```sh
-   sudo dnf install gcc libxkbcommon libxkbcommon-x11 libwayland-client libX11 libXcursor libXrandr libXi vulkan-loader mesa-vulkan-drivers mesa-libGL
-   ```
-   Arch:
-   ```sh
-   sudo pacman -S base-devel libxkbcommon libxkbcommon-x11 wayland libx11 libxcursor libxrandr libxi vulkan-icd-loader mesa
-   ```
-2. Instala Rust:
-   ```sh
-   curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
-   ```
-3. Instala (sin clonar):
-   ```sh
-   cargo install --git https://github.com/USUARIO/limpiador --locked
-   ```
-   El binario queda en `~/.cargo/bin/limpiador`.
-
-**Opcional**
-- Antivirus: instala ClamAV (`sudo apt install clamav` / `sudo dnf install clamav` / `sudo pacman -S clamav`) y actualiza firmas con `sudo freshclam`.
-- Tareas de administrador: necesitan `pkexec` (polkit).
-- Notificaciones: `notify-send` (libnotify).
-- Papelera del desinstalador: `gio` (viene con GLib).
-
-## Actualizar
-
-Repite el mismo comando con `--force`:
-```sh
-cargo install --git https://github.com/USUARIO/limpiador --locked --force
-```
-
-## Desinstalar
-
-```sh
-cargo uninstall limpiador
-```
+Opcional: ClamAV para el antivirus (`sudo apt install clamav && sudo freshclam`), `pkexec` (polkit) para tareas de administrador y `notify-send` para notificaciones.
 
 ## Línea de comandos
 
@@ -100,18 +56,29 @@ cargo uninstall limpiador
 | `limpiador --programar` | Activa la limpieza semanal (domingos 10:00) |
 | `limpiador --desprogramar` | Desactiva la limpieza semanal |
 
-El programador usado en cada sistema:
-
-| Sistema | Programador |
-|---|---|
-| macOS | launchd |
-| Linux | temporizador de usuario de systemd |
-| Windows | Programador de tareas |
-
-## Datos de la app
+La limpieza programada usa launchd en macOS, un temporizador de usuario de systemd en Linux y el Programador de tareas en Windows.
 
 Selección, historial y registros se guardan en `~/.limpiador` (en Windows, `%USERPROFILE%\.limpiador`).
 
+## Publicar una versión (para quien mantiene el proyecto)
+
+GitHub Actions compila y publica los instaladores al subir una etiqueta:
+
+```sh
+git tag v0.1.0
+git push origin v0.1.0
+```
+
+El flujo `.github/workflows/release.yml` genera el instalador de Windows (Inno Setup), los `.app` de macOS (Apple Silicon e Intel) y el paquete de Linux, y los adjunta a la versión. También se puede lanzar a mano desde la pestaña Actions para probarlo sin publicar.
+
+## Compilar desde el código (desarrolladores)
+
+Requiere Rust 1.95 o superior (<https://rustup.rs>). En Windows, además Visual Studio Build Tools con **Desarrollo de escritorio con C++**; en macOS, `xcode-select --install`; en Linux, un compilador de C.
+
+```sh
+cargo install --git https://github.com/Jmezas/limpiador --locked
+```
+
 ## Estado de las pruebas
 
-Probado en ejecución: macOS. Linux y Windows compilan (`cargo check --target x86_64-unknown-linux-gnu` y `x86_64-pc-windows-msvc`), pero no se han ejecutado todavía.
+Probado en ejecución: macOS. Windows y Linux compilan (`cargo check`), pero la app y los instaladores no se han ejecutado en esos sistemas.

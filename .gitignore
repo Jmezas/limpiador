@@ -1,5 +1,6 @@
 # Compilación
 /target/
+/dist/
 
 # Sistema
 .DS_Store
