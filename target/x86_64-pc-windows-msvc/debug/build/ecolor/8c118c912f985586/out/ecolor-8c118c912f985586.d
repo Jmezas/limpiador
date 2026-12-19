@@ -1,0 +1,10 @@
+/Users/jhaser/Desktop/source/limpiador/target/x86_64-pc-windows-msvc/debug/build/ecolor/8c118c912f985586/out/ecolor-8c118c912f985586.d: /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.38.1/src/lib.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.38.1/src/color32.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.38.1/src/hsva_gamma.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.38.1/src/hsva.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.38.1/src/rgba.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.38.1/src/hex_color_runtime.rs
+
+/Users/jhaser/Desktop/source/limpiador/target/x86_64-pc-windows-msvc/debug/build/ecolor/8c118c912f985586/out/libecolor-8c118c912f985586.rmeta: /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.38.1/src/lib.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.38.1/src/color32.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.38.1/src/hsva_gamma.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.38.1/src/hsva.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.38.1/src/rgba.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.38.1/src/hex_color_runtime.rs
+
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.38.1/src/lib.rs:
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.38.1/src/color32.rs:
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.38.1/src/hsva_gamma.rs:
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.38.1/src/hsva.rs:
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.38.1/src/rgba.rs:
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.38.1/src/hex_color_runtime.rs:

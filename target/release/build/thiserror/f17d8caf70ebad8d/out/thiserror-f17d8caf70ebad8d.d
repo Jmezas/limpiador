@@ -1,0 +1,14 @@
+/Users/jhaser/Desktop/source/limpiador/target/release/build/thiserror/f17d8caf70ebad8d/out/thiserror-f17d8caf70ebad8d.d: /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/lib.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/aserror.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/display.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/var.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/private.rs /Users/jhaser/Desktop/source/limpiador/target/release/build/thiserror/445e7e814b255e82/out/private.rs
+
+/Users/jhaser/Desktop/source/limpiador/target/release/build/thiserror/f17d8caf70ebad8d/out/libthiserror-f17d8caf70ebad8d.rlib: /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/lib.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/aserror.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/display.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/var.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/private.rs /Users/jhaser/Desktop/source/limpiador/target/release/build/thiserror/445e7e814b255e82/out/private.rs
+
+/Users/jhaser/Desktop/source/limpiador/target/release/build/thiserror/f17d8caf70ebad8d/out/libthiserror-f17d8caf70ebad8d.rmeta: /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/lib.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/aserror.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/display.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/var.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/private.rs /Users/jhaser/Desktop/source/limpiador/target/release/build/thiserror/445e7e814b255e82/out/private.rs
+
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/lib.rs:
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/aserror.rs:
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/display.rs:
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/var.rs:
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/private.rs:
+/Users/jhaser/Desktop/source/limpiador/target/release/build/thiserror/445e7e814b255e82/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/jhaser/Desktop/source/limpiador/target/release/build/thiserror/445e7e814b255e82/out

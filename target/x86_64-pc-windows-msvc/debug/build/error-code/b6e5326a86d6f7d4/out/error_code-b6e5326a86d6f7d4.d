@@ -1,0 +1,10 @@
+/Users/jhaser/Desktop/source/limpiador/target/x86_64-pc-windows-msvc/debug/build/error-code/b6e5326a86d6f7d4/out/error_code-b6e5326a86d6f7d4.d: /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/error-code-3.4.0/src/lib.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/error-code-3.4.0/src/defs.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/error-code-3.4.0/src/types.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/error-code-3.4.0/src/utils.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/error-code-3.4.0/src/posix.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/error-code-3.4.0/src/system.rs
+
+/Users/jhaser/Desktop/source/limpiador/target/x86_64-pc-windows-msvc/debug/build/error-code/b6e5326a86d6f7d4/out/liberror_code-b6e5326a86d6f7d4.rmeta: /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/error-code-3.4.0/src/lib.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/error-code-3.4.0/src/defs.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/error-code-3.4.0/src/types.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/error-code-3.4.0/src/utils.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/error-code-3.4.0/src/posix.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/error-code-3.4.0/src/system.rs
+
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/error-code-3.4.0/src/lib.rs:
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/error-code-3.4.0/src/defs.rs:
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/error-code-3.4.0/src/types.rs:
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/error-code-3.4.0/src/utils.rs:
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/error-code-3.4.0/src/posix.rs:
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/error-code-3.4.0/src/system.rs:

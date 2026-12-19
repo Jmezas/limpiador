@@ -1,0 +1,14 @@
+/Users/jhaser/Desktop/source/limpiador/target/debug/build/serde/5307d30b1e30471f/out/serde-5307d30b1e30471f.d: /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /Users/jhaser/Desktop/source/limpiador/target/debug/build/serde/774b93995d14abce/out/private.rs
+
+/Users/jhaser/Desktop/source/limpiador/target/debug/build/serde/5307d30b1e30471f/out/libserde-5307d30b1e30471f.rlib: /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /Users/jhaser/Desktop/source/limpiador/target/debug/build/serde/774b93995d14abce/out/private.rs
+
+/Users/jhaser/Desktop/source/limpiador/target/debug/build/serde/5307d30b1e30471f/out/libserde-5307d30b1e30471f.rmeta: /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /Users/jhaser/Desktop/source/limpiador/target/debug/build/serde/774b93995d14abce/out/private.rs
+
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs:
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs:
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs:
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs:
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs:
+/Users/jhaser/Desktop/source/limpiador/target/debug/build/serde/774b93995d14abce/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/jhaser/Desktop/source/limpiador/target/debug/build/serde/774b93995d14abce/out

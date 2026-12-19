@@ -1,0 +1,10 @@
+/Users/jhaser/Desktop/source/limpiador/target/debug/build/egui-winit/ae2c0191fab3da27/out/egui_winit-ae2c0191fab3da27.d: /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/lib.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/macos_scroll_momentum.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/clipboard.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/dropped_file.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/safe_area.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/window_settings.rs
+
+/Users/jhaser/Desktop/source/limpiador/target/debug/build/egui-winit/ae2c0191fab3da27/out/libegui_winit-ae2c0191fab3da27.rmeta: /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/lib.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/macos_scroll_momentum.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/clipboard.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/dropped_file.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/safe_area.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/window_settings.rs
+
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/lib.rs:
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/macos_scroll_momentum.rs:
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/clipboard.rs:
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/dropped_file.rs:
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/safe_area.rs:
+/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/window_settings.rs:
