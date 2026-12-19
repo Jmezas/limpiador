@@ -1,1 +1,1 @@
-/Users/jhaser/Desktop/source/limpiador/target/release/limpiador: /Users/jhaser/Desktop/source/limpiador/src/main.rs
+/Users/jhaser/Desktop/source/limpiador/target/release/limpiador: /Users/jhaser/Desktop/source/limpiador/src/desinstalar.rs /Users/jhaser/Desktop/source/limpiador/src/main.rs /Users/jhaser/Desktop/source/limpiador/src/plat/mac.rs /Users/jhaser/Desktop/source/limpiador/src/plat/mod.rs /Users/jhaser/Desktop/source/limpiador/src/proteccion.rs /Users/jhaser/Desktop/source/limpiador/src/ui.rs

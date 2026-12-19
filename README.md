@@ -8,7 +8,7 @@ No borra proyectos, documentos ni archivos antiguos. Solo cachés, registros y d
 
 ## Requisitos comunes
 
-- Rust estable con `cargo`: <https://rustup.rs>. Asegura que `~/.cargo/bin` esté en el PATH.
+- Rust 1.95 o superior (`egui` 0.38 lo exige) con `cargo`: <https://rustup.rs>. Asegura que `~/.cargo/bin` esté en el PATH.
 
 ## macOS
 
@@ -22,7 +22,7 @@ No borra proyectos, documentos ni archivos antiguos. Solo cachés, registros y d
    ```
 3. Instala (sin clonar):
    ```sh
-   cargo install --git https://github.com/USUARIO/limpiador
+   cargo install --git https://github.com/USUARIO/limpiador --locked
    ```
    El binario queda en `~/.cargo/bin/limpiador`.
 
@@ -37,7 +37,7 @@ No borra proyectos, documentos ni archivos antiguos. Solo cachés, registros y d
 2. Instala Rust con `rustup-init.exe` (toolchain `stable-x86_64-pc-windows-msvc`).
 3. En PowerShell, instala (sin clonar):
    ```powershell
-   cargo install --git https://github.com/USUARIO/limpiador
+   cargo install --git https://github.com/USUARIO/limpiador --locked
    ```
    El binario queda en `%USERPROFILE%\.cargo\bin\limpiador.exe`. No abre ventana de consola.
 
@@ -48,19 +48,19 @@ No borra proyectos, documentos ni archivos antiguos. Solo cachés, registros y d
 
 ## Linux
 
-1. Instala las dependencias de compilación y de ejecución.
+1. Instala un compilador de C y las bibliotecas de ejecución. La app carga X11, Wayland y xkbcommon en tiempo de ejecución, así que no hacen falta los paquetes `-dev`. Dibuja con `wgpu`: necesita un controlador Vulkan u OpenGL.
 
    Debian / Ubuntu:
    ```sh
-   sudo apt install build-essential pkg-config libxkbcommon-dev libwayland-dev libx11-dev libxcursor-dev libxrandr-dev libxi-dev libgl1-mesa-dev libssl-dev
+   sudo apt install build-essential libxkbcommon0 libxkbcommon-x11-0 libwayland-client0 libx11-6 libxcursor1 libxrandr2 libxi6 libvulkan1 mesa-vulkan-drivers libgl1
    ```
    Fedora:
    ```sh
-   sudo dnf install gcc pkgconf-pkg-config libxkbcommon-devel wayland-devel libX11-devel libXcursor-devel libXrandr-devel libXi-devel mesa-libGL-devel openssl-devel
+   sudo dnf install gcc libxkbcommon libxkbcommon-x11 libwayland-client libX11 libXcursor libXrandr libXi vulkan-loader mesa-vulkan-drivers mesa-libGL
    ```
    Arch:
    ```sh
-   sudo pacman -S base-devel pkgconf libxkbcommon wayland libx11 libxcursor libxrandr libxi mesa openssl
+   sudo pacman -S base-devel libxkbcommon libxkbcommon-x11 wayland libx11 libxcursor libxrandr libxi vulkan-icd-loader mesa
    ```
 2. Instala Rust:
    ```sh
@@ -68,7 +68,7 @@ No borra proyectos, documentos ni archivos antiguos. Solo cachés, registros y d
    ```
 3. Instala (sin clonar):
    ```sh
-   cargo install --git https://github.com/USUARIO/limpiador
+   cargo install --git https://github.com/USUARIO/limpiador --locked
    ```
    El binario queda en `~/.cargo/bin/limpiador`.
 
@@ -82,7 +82,7 @@ No borra proyectos, documentos ni archivos antiguos. Solo cachés, registros y d
 
 Repite el mismo comando con `--force`:
 ```sh
-cargo install --git https://github.com/USUARIO/limpiador --force
+cargo install --git https://github.com/USUARIO/limpiador --locked --force
 ```
 
 ## Desinstalar
