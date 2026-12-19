@@ -1,9 +1,0 @@
-/Users/jhaser/Desktop/source/limpiador/target/release/build/linebender_resource_handle/1c6048bca797f0f8/out/linebender_resource_handle-1c6048bca797f0f8.d: /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linebender_resource_handle-0.1.1/src/lib.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linebender_resource_handle-0.1.1/src/blob.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linebender_resource_handle-0.1.1/src/font.rs
-
-/Users/jhaser/Desktop/source/limpiador/target/release/build/linebender_resource_handle/1c6048bca797f0f8/out/liblinebender_resource_handle-1c6048bca797f0f8.rlib: /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linebender_resource_handle-0.1.1/src/lib.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linebender_resource_handle-0.1.1/src/blob.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linebender_resource_handle-0.1.1/src/font.rs
-
-/Users/jhaser/Desktop/source/limpiador/target/release/build/linebender_resource_handle/1c6048bca797f0f8/out/liblinebender_resource_handle-1c6048bca797f0f8.rmeta: /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linebender_resource_handle-0.1.1/src/lib.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linebender_resource_handle-0.1.1/src/blob.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linebender_resource_handle-0.1.1/src/font.rs
-
-/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linebender_resource_handle-0.1.1/src/lib.rs:
-/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linebender_resource_handle-0.1.1/src/blob.rs:
-/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linebender_resource_handle-0.1.1/src/font.rs:

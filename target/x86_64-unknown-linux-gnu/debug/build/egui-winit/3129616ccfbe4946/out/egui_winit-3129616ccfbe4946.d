@@ -1,9 +1,0 @@
-/Users/jhaser/Desktop/source/limpiador/target/x86_64-unknown-linux-gnu/debug/build/egui-winit/3129616ccfbe4946/out/egui_winit-3129616ccfbe4946.d: /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/lib.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/clipboard.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/dropped_file.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/safe_area.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/window_settings.rs
-
-/Users/jhaser/Desktop/source/limpiador/target/x86_64-unknown-linux-gnu/debug/build/egui-winit/3129616ccfbe4946/out/libegui_winit-3129616ccfbe4946.rmeta: /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/lib.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/clipboard.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/dropped_file.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/safe_area.rs /Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/window_settings.rs
-
-/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/lib.rs:
-/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/clipboard.rs:
-/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/dropped_file.rs:
-/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/safe_area.rs:
-/Users/jhaser/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/window_settings.rs:
