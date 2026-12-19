@@ -1,0 +1,18 @@
+# Compilación
+/target/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editores
+.idea/
+.vscode/
+*.swp
+
+# Claude Code (configuración local)
+.claude/settings.local.json
+
+# Datos locales y secretos
+.env
+*.log
