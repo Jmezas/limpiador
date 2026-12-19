@@ -1,13 +1,14 @@
 # Limpiador
 
+Sustituye `USUARIO` por la cuenta de GitHub donde esté publicado el repositorio.
+
 Limpiador de escritorio para macOS, Windows y Linux, escrito en Rust (`eframe`/`egui`). Mismas funciones en los tres sistemas: limpieza de cachés y registros, desinstalador con restos, análisis de espacio, mantenimiento, programas de inicio, protección y limpieza programada.
 
 No borra proyectos, documentos ni archivos antiguos. Solo cachés, registros y datos regenerables. El desinstalador manda todo a la papelera.
 
 ## Requisitos comunes
 
-- Rust estable (1.80 o superior) con `cargo`: <https://rustup.rs>
-- Código fuente en esta carpeta (`Cargo.toml` en la raíz)
+- Rust estable con `cargo`: <https://rustup.rs>. Asegura que `~/.cargo/bin` esté en el PATH.
 
 ## macOS
 
@@ -19,11 +20,11 @@ No borra proyectos, documentos ni archivos antiguos. Solo cachés, registros y d
    ```sh
    curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
    ```
-3. Compila y ejecuta:
+3. Instala (sin clonar):
    ```sh
-   cargo run --release
+   cargo install --git https://github.com/USUARIO/limpiador
    ```
-   El binario queda en `target/release/limpiador`.
+   El binario queda en `~/.cargo/bin/limpiador`.
 
 **Opcional**
 - Antivirus con reglas de XProtect: `brew install yara`
@@ -34,11 +35,11 @@ No borra proyectos, documentos ni archivos antiguos. Solo cachés, registros y d
 
 1. Instala Visual Studio Build Tools con la carga **Desarrollo de escritorio con C++**: <https://visualstudio.microsoft.com/visual-cpp-build-tools/>
 2. Instala Rust con `rustup-init.exe` (toolchain `stable-x86_64-pc-windows-msvc`).
-3. En PowerShell, compila y ejecuta:
+3. En PowerShell, instala (sin clonar):
    ```powershell
-   cargo run --release
+   cargo install --git https://github.com/USUARIO/limpiador
    ```
-   El binario queda en `target\release\limpiador.exe`. En release no abre ventana de consola.
+   El binario queda en `%USERPROFILE%\.cargo\bin\limpiador.exe`. No abre ventana de consola.
 
 **Notas**
 - Las tareas de administrador piden confirmación de UAC.
@@ -65,11 +66,11 @@ No borra proyectos, documentos ni archivos antiguos. Solo cachés, registros y d
    ```sh
    curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
    ```
-3. Compila y ejecuta:
+3. Instala (sin clonar):
    ```sh
-   cargo run --release
+   cargo install --git https://github.com/USUARIO/limpiador
    ```
-   El binario queda en `target/release/limpiador`.
+   El binario queda en `~/.cargo/bin/limpiador`.
 
 **Opcional**
 - Antivirus: instala ClamAV (`sudo apt install clamav` / `sudo dnf install clamav` / `sudo pacman -S clamav`) y actualiza firmas con `sudo freshclam`.
@@ -77,24 +78,17 @@ No borra proyectos, documentos ni archivos antiguos. Solo cachés, registros y d
 - Notificaciones: `notify-send` (libnotify).
 - Papelera del desinstalador: `gio` (viene con GLib).
 
-## Instalar el binario
+## Actualizar
 
-Copia el binario compilado a una carpeta del PATH.
-
-- macOS / Linux:
-  ```sh
-  cargo build --release
-  sudo cp target/release/limpiador /usr/local/bin/
-  ```
-- Windows (PowerShell):
-  ```powershell
-  cargo build --release
-  Copy-Item target\release\limpiador.exe $env:USERPROFILE\.cargo\bin\
-  ```
-
-O instala con cargo desde esta carpeta:
+Repite el mismo comando con `--force`:
 ```sh
-cargo install --path .
+cargo install --git https://github.com/USUARIO/limpiador --force
+```
+
+## Desinstalar
+
+```sh
+cargo uninstall limpiador
 ```
 
 ## Línea de comandos
